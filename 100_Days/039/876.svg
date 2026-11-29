@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Animated slow and fast pointers moving through a linked list">
+  <rect width="900" height="300" rx="18" fill="#101827"/>
+  <text x="450" y="38" fill="#f8fafc" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" font-weight="700">Slow moves 1 step · Fast moves 2 steps</text>
+  <g font-family="Arial, sans-serif" font-size="16" text-anchor="middle">
+    <g fill="#1e293b" stroke="#93c5fd" stroke-width="2">
+      <rect x="70" y="112" width="105" height="58" rx="10"/><rect x="205" y="112" width="105" height="58" rx="10"/>
+      <rect x="340" y="112" width="105" height="58" rx="10"/><rect x="475" y="112" width="105" height="58" rx="10"/>
+      <rect x="610" y="112" width="105" height="58" rx="10"/><rect x="745" y="112" width="85" height="58" rx="10"/>
+    </g>
+    <g fill="#f8fafc">
+      <text x="122" y="147">1</text><text x="257" y="147">2</text><text x="392" y="147">3</text>
+      <text x="527" y="147">4</text><text x="662" y="147">5</text><text x="787" y="147">6</text>
+    </g>
+    <g stroke="#64748b" stroke-width="2" fill="none">
+      <path d="M175 141 H201 M195 135 L201 141 L195 147"/><path d="M310 141 H336 M330 135 L336 141 L330 147"/>
+      <path d="M445 141 H471 M465 135 L471 141 L465 147"/><path d="M580 141 H606 M600 135 L606 141 L600 147"/>
+      <path d="M715 141 H741 M735 135 L741 141 L735 147"/>
+    </g>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+    <text x="122" y="91" fill="#34d399">slow</text>
+    <text x="122" y="205" fill="#fbbf24">fast</text>
+  </g>
+  <g>
+    <circle r="9" fill="#34d399">
+      <animate attributeName="cx" values="122;257;392;527" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="102;102;102;102" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="9" fill="#fbbf24">
+      <animate attributeName="cx" values="122;392;662;787" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="216;216;216;216" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="450" y="260" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="15" text-anchor="middle">When fast reaches the end, slow is at the middle.</text>
+  <text x="450" y="282" fill="#94a3b8" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">Illustration: six-node list; slow stops at node 4 (the second middle).</text>
+</svg>
