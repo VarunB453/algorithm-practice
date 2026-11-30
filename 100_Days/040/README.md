@@ -190,7 +190,7 @@ The following animation uses the example `[1, 2, 3, 4, 5]`, with
 together until the predecessor of `4` is found.
 
 ![Two-pointer walkthrough for removing the second node from the
-end](assets/remove-nth-from-end.gif)
+end](19.gif)
 
 ### Optimal Python 3 Solution
 
