@@ -78,7 +78,7 @@ The accompanying `binary_search_animation.gif` illustrates how the
 search interval shrinks for `num = 16`. The highlighted candidate is the
 current midpoint; the interval updates after each comparison.
 
-![Binary search animation for num = 16](binary_search_animation.gif)
+![Binary search animation for num = 16](367.gif)
 
 ### Optimal Python 3 solution
 
