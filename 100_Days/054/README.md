@@ -145,7 +145,7 @@ The green cells represent the current window. Watch the right pointer
 expand the window and the left pointer shrink it whenever the sum
 reaches the target.
 
-![Sliding Window Animation](sliding_window_animation.gif)
+![Sliding Window Animation](209.gif)
 
 ### Step-by-step walkthrough
 
